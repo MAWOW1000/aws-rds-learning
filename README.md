@@ -1,11 +1,15 @@
 # AWS RDS Learning - Node.js
 
-A Node.js + Express project for learning AWS RDS (MySQL) integration.
+A Node.js + Express project for learning AWS RDS (MySQL) integration with a modern CRUD UI.
+
+**Live Demo**: [https://aws-rds-learning.onrender.com](https://aws-rds-learning.onrender.com)
 
 ## Project Structure
 
 ```
 aws-rds-learning/
+├── public/
+│   └── index.html               # Modern CRUD UI (TailwindCSS + Lucide)
 ├── src/
 │   ├── app.js                    # Express server entry point
 │   ├── config/
@@ -117,6 +121,23 @@ curl -X PUT http://localhost:3000/api/users/1 \
 # Delete a user
 curl -X DELETE http://localhost:3000/api/users/1
 ```
+
+## Deployment
+
+### Render (Live)
+
+The app is deployed on [Render](https://render.com) at [https://aws-rds-learning.onrender.com](https://aws-rds-learning.onrender.com).
+
+Environment variables are configured in the Render dashboard:
+- `DB_HOST` — RDS endpoint
+- `DB_PORT` — 3306
+- `DB_USER` — admin
+- `DB_PASSWORD` — (set in Render)
+- `DB_NAME` — rds_learning
+
+### GitHub
+
+Repository: [https://github.com/MAWOW1000/aws-rds-learning](https://github.com/MAWOW1000/aws-rds-learning)
 
 ## Key Concepts to Explore
 
